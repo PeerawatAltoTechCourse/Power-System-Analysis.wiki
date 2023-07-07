@@ -29,6 +29,12 @@ _Overall Series RLC circuit_
 
 ![phasor](https://github.com/PeerawatAltoTechCourse/Power-System-Analysis/assets/132571902/19da980f-66d5-46c2-8641-121680437725)
 
+- the 1/60 is "T=1/f" , period of one cycle , when I'm using 60 Hz
+
+- the 3.3msec is the different time of V - I
+
+- And 360 degree is one circle unit , so after we multiply we'll get the "degree" unit
+
 - The result is 71.28 degree , lagging
 
 3. Other parameter such as RMS
